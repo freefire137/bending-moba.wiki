@@ -1,3 +1,2 @@
 
-This project is dedicated to creating a combat arena VR game, focused on terrain manipulation and element interaction.
-Game would include elements of classical MOBAs such as exp. that translates into stat increases and specs.
+This project (BenderVR) is dedicated to creating a motion-based, combat arena VR game. BenderVR focuses on terrain influence. More specifically how players (dubbed "benders") capitalize on the innate geography of the maps, and pushing the innate advantage certain characters have in these environments. Conversely, the game is also about the benders alter the geography of the map to create combat advantages throughout the game. BenderVR seeks to capitalize on the popular element of "scaling" -- the process in which a bender becomes stronger, or scales upward in strength. Though combat and in-match objectives, benders accumulate experience points to be spent in game on stats, stronger powers, or outright new powers.
